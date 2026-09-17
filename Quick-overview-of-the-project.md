@@ -4,11 +4,19 @@
 
 </div>
 
+🇺🇸
 1. [What Is SiftPipe?](#what-is-siftpipe)
 2. [What Is SiftPipe For?](#what-is-siftpipe-for)
 3. [What Problem Does SiftPipe Solve?](#what-problem-does-siftpipe-solve)
 4. [What Design Principles Underlie SiftPipe?](#what-design-principles-underlie-siftpipe)
 5. [How Does SiftPipe Accomplish Its Goals?](#how-does-siftpipe-accomplish-its-goals)
+
+🇦🇷
+1. [¿Qué es SiftPipe?](#qué-es-siftpipe)
+2. [¿Para qué sirve SiftPipe?](#para-qué-sirve-siftpipe)
+3. [¿Qué problema resuelve SiftPipe?](#qué-problema-resuelve-siftpipe)
+4. [¿Qué principios de diseño sigue SiftPipe?](#qué-principios-de-diseño-sigue-siftpipe)
+5. [¿Cómo logra SiftPipe sus objetivos?](#cómo-logra-siftpipe-sus-objetivos)
 
 ---
 
